@@ -498,10 +498,10 @@
   "checkedAt": "2026-12-14"
  },
  "https://github.com/dream-num/dsh-univer-office": {
-  "stars": 798,
+  "stars": 805,
   "createdAt": "2026-08-15",
-  "etag": "W/\"1f160daf5ca3b3232f0f50f127037fb6bc8ac5a0cbf94b4ea0624d1c62b85a86\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"37447dc68d167ad7fce884d0ed455f671042925810289deeef01fa837decc885\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/dsh-external/browser4-dsh": {
   "stars": null,
@@ -600,8 +600,8 @@
  "https://github.com/fakechris/dsh-harness-ops": {
   "stars": 16,
   "createdAt": "2026-08-11",
-  "etag": "W/\"0e88693e8c7f9af0f586d1186a25a7fc84eaf74c0f6d9b1b9e71d9a148717fbb\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"d2944f1f56f0896c65c0b5db50d9b7d7c43f947ea4b887914313a732b8eecf99\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/fakechris/dsh-track": {
   "stars": 5,
@@ -1720,52 +1720,52 @@
   "checkedAt": "2026-08-18"
  },
  "https://github.com/PerryLink/dsh-auto-review": {
-  "stars": 257,
+  "stars": 262,
   "createdAt": "2026-08-13",
-  "etag": "W/\"48259530cc8403a042a5160fe896a608a21f02b9a06f5fbf5926fb76da741027\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"bd5d9c7002f89bf964671cb2a41bbf5a4666ea95ba33549953b57071f4b71306\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-background-agents": {
   "stars": 19,
   "createdAt": "2026-08-14",
-  "etag": "W/\"7f86357a91801613c5f2720537eaa425ae0c5a0cd9a4d0d3c9f62846c834300b\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"a7b1fcdb876804e8e6d36b4bf3a5e5cc7c234f18d0b0fe3c69eeee397ea42f59\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-budget": {
   "stars": 13,
   "createdAt": "2026-08-16",
-  "etag": "W/\"14834d7abc3195bb0616361fdd26b8272322af90f7cbdcba48fc7c4e896dde73\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"eb98e8ed6e68ea77d30a4f87d94bfa6390b05d927833718b7b88c06337db9ccd\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-checkpoint-rewind": {
-  "stars": 35,
+  "stars": 34,
   "createdAt": "2026-08-13",
-  "etag": "W/\"8191a59a9c36b7ad8185a1504a78827e1abfb675fdfe94e28fe43f2f91fc499e\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"0a8421001a73553cc46e921ecc56052f777d695c8515aaf32dcf4dab15409484\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-claude-move": {
   "stars": 37,
   "createdAt": "2026-08-13",
-  "etag": "W/\"9e7b88424e52a921f787bb04b58e15a7e7cd5ae92f23b6256050981d7b644190\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"664dcf54f36cf3ee30087d22ab5ce1a0fc1ec418daadee0a5278d19b86a1ea6b\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-click": {
   "stars": 29,
   "createdAt": "2026-08-16",
-  "etag": "W/\"4284aef9b49ad8108b79d22b01870afbca3308592681cee1aa4178798643e07b\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"fb5100ebd5ed31e260574678b90178f89addc86123bc0af278e66e81f47cce0e\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-composer-history": {
   "stars": 22,
   "createdAt": "2026-08-13",
-  "etag": "W/\"e0c13256df7a2596c5f1c8406e5757e5db3f54a346cdf96964e931737b0895dd\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"ab73c360f8b9b084ec1acec6140562caea0dd646709df20f2f866b79f4757824\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-defend": {
-  "stars": 32,
+  "stars": 34,
   "createdAt": "2026-08-16",
-  "etag": "W/\"8fb978bf93cdc8e205be98b433a7fb2350f595df99e83ebf8619422909781130\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"f275ba0012f7a10d1442788d94868feb55ec6252be8929673dc8eda49d5417ca\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-doublecheck": {
   "stars": 63,
@@ -1776,44 +1776,44 @@
  "https://github.com/PerryLink/dsh-draw": {
   "stars": 15,
   "createdAt": "2026-08-16",
-  "etag": "W/\"0958bb43b80b79bcbac6e4437c130fc64b36161a652865f2af8a5cb2e6803500\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"fc6e5e9832467522be59810682e8e787be771bf6b157f0422bf5b811175ecb11\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-fast": {
   "stars": 14,
   "createdAt": "2026-08-17",
-  "etag": "W/\"813522281c550e9f5526cea721f7df2bd17e5068a7c80e864f855bf52e4ccdb6\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"f8b7c187c8d5f49e5d218a5482d87b2b9f44c2d23a78847e71c6d31e3a7d0594\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-github": {
   "stars": 35,
   "createdAt": "2026-08-13",
-  "etag": "W/\"ba00849a4fc679919484004fcc21361ce6b2f6cd9fe88c2798c3224b1ab13867\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"5be8f4254e295f8bd3a8e8a7a1deca31f4aec5037bad5b093ccc3c3ada9ff247\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-library": {
-  "stars": 36,
+  "stars": 35,
   "createdAt": "2026-08-16",
-  "etag": "W/\"48e9acf8524ef5a69a5134bdd8c2e4222aecb35f2baf4be6bd62b83ac07d518c\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"03f7e691e9f207e6be22a9075db5ef908670de00e5170c8e526ac5a8caa9ec8c\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-local-ai": {
-  "stars": 28,
+  "stars": 29,
   "createdAt": "2026-08-17",
-  "etag": "W/\"9b63c1a1b9d5f4b1e6dbaa8b93701c81a19fdbc4ea30e1bf4ed697a3e52c6e06\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"bc3789026ceff420c26297c74744bae511ca264b1818b283d83c4d2f1154cfb4\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-lsp-actions": {
-  "stars": 43,
+  "stars": 44,
   "createdAt": "2026-08-13",
-  "etag": "W/\"c5a0526048c305b9dd891a2cddb8b383168a3ade398f76cacbb7ec8ee707a6aa\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"9e70153ade8be679e42dffcf3f1fa68242069d5c20785c461a3a35e3e5d6e6a9\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-mask": {
   "stars": 21,
   "createdAt": "2026-08-17",
-  "etag": "W/\"56bebb7b3509465733a74eaa86b61c8014a9bcae00c15ec64bdf37610d3881f9\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"54fcaf9a461e5c77bb967b271ca28e312d65ecd267adad0222b06b12e8d3655a\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-mcp-panel": {
   "stars": 101,
@@ -1830,68 +1830,68 @@
  "https://github.com/PerryLink/dsh-observe": {
   "stars": 21,
   "createdAt": "2026-08-16",
-  "etag": "W/\"bcd3bb2ffee9de2f4bfdf0f288c2c8da2a48d02e469fbcc88b6f7d662e2968f1\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"35e0052f1a3e124c1dd0f5ecd37cc4ce8a6b73bf737261d7ddba376bd2ae5f5d\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-output-styles": {
   "stars": 17,
   "createdAt": "2026-08-13",
-  "etag": "W/\"654758b19ef418b7d3138fe1f5c3c57b55dd5cb33aeb62b902e48e2e96c0ec9c\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"00f122224590471f4e0715104dcbc4dbfc38d1e9bc2f7b48daf93fcc67b317bc\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-permission-rules": {
-  "stars": 146,
+  "stars": 137,
   "createdAt": "2026-08-13",
-  "etag": "W/\"4520974a7c57d059f4f5ed29e4156e3292d2fa6723a1944e05b508f9d63ba6e4\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"b6c9cb372ac4a5e06bafee929d892bf7d697b23f4a3c4435473a07dbedc9de7e\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-plugin-guide": {
   "stars": 75,
   "createdAt": "2026-08-13",
-  "etag": "W/\"01eaaee800a797ce5cfb78f81db2c904ea39b3aefab0e1bf9506d3b3737ee818\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"726520fd6e91516c6bcada09af448a80e376d759327450f767e248c91f5a71a9\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-score": {
   "stars": 16,
   "createdAt": "2026-08-17",
-  "etag": "W/\"8832ba82c1716fd021aeede27b2fe390abea951c6fa545ae95ff1629a4fddb70\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"173cdc6dd40b37a0ca78a44abfd55a4784bc56e7d5e1722492f43859dd0cb4af\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-session-pin": {
   "stars": 15,
   "createdAt": "2026-08-13",
-  "etag": "W/\"4a7bd21da2e90628f1177372798f1c9969a0315163d05da273fe6780fb5f06b8\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"08fc0845c7b654127a1bb9cc4c41e33230831a18c359f00e23b8f5ee86174e47\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-session-sync": {
   "stars": 51,
   "createdAt": "2026-08-16",
-  "etag": "W/\"9c402846279e6f5feabb2d04d0260f83e6244c388849205b1e5fb3ed6b3949cb\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"7761aeab4be9563abab393281d9d80caa1601c04bceacb220f79fba01fe2456d\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-skill-pack-security": {
   "stars": 25,
   "createdAt": "2026-08-13",
-  "etag": "W/\"27f7dd03ff4f4766b3705596044d76030614f4268baee1f63aec40c578cc3241\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"cb82afaa1ff9c1ba5598662de8a069cddf185e3bc2781e9408054e3b7e784d04\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-talk": {
   "stars": 22,
   "createdAt": "2026-08-16",
-  "etag": "W/\"49b86d09b447a44d6bf0a38c53f0cbca262ec4e2be24341fe7f99b7492e49acf\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"95566feb78b80e1b06b67aeb7f6501dd609026ae4b0801ba2aa14cdfaaeec25a\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-test-drive": {
   "stars": 16,
   "createdAt": "2026-08-17",
-  "etag": "W/\"6199b94ef8ce757dca7b107bea827702c8baf1b0d5e4a95abe718e77e8bd6df7\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"556c11b45493ec4a924e6af27c2aaef8b7e3d628a34e3d9d951ff7bf1e797c5d\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PerryLink/dsh-translate": {
   "stars": 4,
   "createdAt": "2026-11-08",
-  "etag": "W/\"5d8f0ffd19fbd2766d8979c3bec9b5c578e8083bd66e33e6f42640de52786d4c\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"4cc11956b4f7f298ef139ceaf03ee5591e5a24640b544b30eeba9b16fa3b3114\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/PGZXB/dsh-feishu": {
   "stars": 38,
@@ -1980,8 +1980,8 @@
  "https://github.com/sandbaseai/sandbase-skills": {
   "stars": 213,
   "createdAt": "2026-07-29",
-  "etag": "W/\"a0bb274473d5c87b46b85efd83bbed20013c80dc83f21d47a96aeeec2cdb669f\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"f36e092c221ef8a10bac7b960132faa85070f735c90827573df1292a8b0843a5\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/Sanqi-normal/dsh-webui-market-plugin": {
   "stars": 105,
@@ -2076,8 +2076,8 @@
  "https://github.com/SunQingyuan0/Kabutack": {
   "stars": 3,
   "createdAt": "2026-08-17",
-  "etag": "W/\"f94074f818a18eeec9ae110c048e3c4443b332dc9c1a73d55786d3bd916ce74f\"",
-  "checkedAt": "2026-12-09"
+  "etag": "W/\"dba57c3136fff7e262b8a0dad431eaf93bb816ab7c80cd97d3e1427c4e7e1a64\"",
+  "checkedAt": "2026-12-16"
  },
  "https://github.com/sunshine-lang/dsh-pdf": {
   "stars": 7,
